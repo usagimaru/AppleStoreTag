@@ -6,17 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		51E5700F2F48D03300B09F32 /* AppleStoreTagApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E5700B2F48D03300B09F32 /* AppleStoreTagApp.swift */; };
+		51E570102F48D03300B09F32 /* ProductTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E5700D2F48D03300B09F32 /* ProductTag.swift */; };
+		51E570112F48D03300B09F32 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51E5700C2F48D03300B09F32 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		51E56FFD2F4867D900B09F32 /* AppleStoreTag.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppleStoreTag.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E5700B2F48D03300B09F32 /* AppleStoreTagApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleStoreTagApp.swift; sourceTree = "<group>"; };
+		51E5700C2F48D03300B09F32 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		51E5700D2F48D03300B09F32 /* ProductTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductTag.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		51E56FFF2F4867D900B09F32 /* AppleStoreTag */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AppleStoreTag;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		51E56FFA2F4867D900B09F32 /* Frameworks */ = {
@@ -32,7 +33,7 @@
 		51E56FF42F4867D900B09F32 = {
 			isa = PBXGroup;
 			children = (
-				51E56FFF2F4867D900B09F32 /* AppleStoreTag */,
+				51E5700E2F48D03300B09F32 /* AppleStoreTag */,
 				51E56FFE2F4867D900B09F32 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +44,16 @@
 				51E56FFD2F4867D900B09F32 /* AppleStoreTag.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		51E5700E2F48D03300B09F32 /* AppleStoreTag */ = {
+			isa = PBXGroup;
+			children = (
+				51E5700B2F48D03300B09F32 /* AppleStoreTagApp.swift */,
+				51E5700D2F48D03300B09F32 /* ProductTag.swift */,
+				51E5700C2F48D03300B09F32 /* Assets.xcassets */,
+			);
+			path = AppleStoreTag;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +70,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				51E56FFF2F4867D900B09F32 /* AppleStoreTag */,
 			);
 			name = AppleStoreTag;
 			packageProductDependencies = (
@@ -109,6 +117,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51E570112F48D03300B09F32 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +128,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51E5700F2F48D03300B09F32 /* AppleStoreTagApp.swift in Sources */,
+				51E570102F48D03300B09F32 /* ProductTag.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
