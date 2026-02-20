@@ -76,7 +76,7 @@ struct ProductTag: View {
 	}
 }
 
-#Preview {
+#Preview("MacBook Pro") {
 	ZStack {
 		ProductTag(productName: "MacBook Pro",
 				   productSecondaryLabel: "16インチ",
@@ -93,3 +93,20 @@ struct ProductTag: View {
 			}
 	}
 }
+
+#Preview("G4 Cube") {
+	ZStack {
+		ProductTag(productName: "Power Mac G4 Cube",
+				   productSecondaryLabel: "450 MHz",
+				   productColors: [
+					ProductColor(border: .black.opacity(0.8),
+								 fill: .gray.opacity(0.4)),
+				   ],
+				   isNew: true)
+		.padding(100)
+		.background {
+			Color(hue: 35/360, saturation: 0.42, brightness: 0.95)
+		}
+	}
+}
+
